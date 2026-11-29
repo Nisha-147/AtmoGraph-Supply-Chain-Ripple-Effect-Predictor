@@ -51,3 +51,7 @@ AtmoGraph is an advanced Data Science and Machine Learning project designed to a
 ## Model Tuning & Interactive Visualization Updates
 - Refined hyperparameter settings and feature importance thresholds for late delivery risk classification.
 - Enhanced interactive supply chain delay charts and regional risk breakdowns in the Streamlit interface.
+
+## Ripple Effect Simulation & End-to-End Integration
+- Integrated multi-node supply chain disruption simulation and downstream delay propagation metrics.
+- Verified end-to-end dashboard responsiveness and model inference stability for final review.
