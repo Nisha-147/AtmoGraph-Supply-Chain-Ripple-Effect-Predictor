@@ -59,3 +59,7 @@ AtmoGraph is an advanced Data Science and Machine Learning project designed to a
 ## Final Documentation, Deployment Readiness & Testing
 - Conducted final validation of supply chain risk predictions, ripple effect charts, and data pipelines.
 - Polished repository structure and documentation ahead of final internship review submission.
+
+## Post-Mid Review Refinements & Model Optimization
+- Incorporated mid-review feedback to refine supply chain risk scoring and feature weighting.
+- Optimized Streamlit dashboard layout and state handling for faster interactive analysis.
